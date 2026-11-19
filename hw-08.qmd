@@ -4,6 +4,18 @@
 
 **Due: December 1, 2026**
 
-@exr-expressions
+@exr-Lp-syntax
 
-{{< include /exercises/expressions.qmd >}}
+{{< include /exercises/Lp-syntax.qmd >}}
+
+@exr-polish
+
+{{< include /exercises/polish.qmd >}}
+
+@exr-sheffer
+
+{{< include /exercises/sheffer.qmd >}}
+
+@exr-expressing-semantic-notions
+
+{{< include /exercises/expressing-semantic-notions.qmd >}}

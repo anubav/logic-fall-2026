@@ -148,7 +148,10 @@ assignments:
     assigned: 2026-11-17
     due: 2026-12-01
     exercises:
-      - expressions
+      - Lp-syntax
+      - polish
+      - sheffer
+      - expressing-semantic-notions
   - name: Homework 7
     assigned: 2026-11-26
     due: 2026-12-03
