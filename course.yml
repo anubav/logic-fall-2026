@@ -139,6 +139,7 @@ assignments:
   - name: Exam 2
     assigned: 2026-11-10
     due: 2026-11-17
+    show_solutions: true
     exercises:
       - syllogisms-validity
       - proof-generalization

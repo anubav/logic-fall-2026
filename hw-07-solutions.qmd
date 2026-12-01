@@ -1,0 +1,36 @@
+# Exam 2 (with solutions) {.unnumbered}
+
+{{< include /assets/macros/macros.qmd >}}
+
+
+@exr-syllogisms-validity
+
+{{< include /exercises/syllogisms-validity.qmd >}}
+
+**Solution:**
+
+{{< include /solutions/syllogisms-validity.qmd >}}
+
+@exr-proof-generalization
+
+{{< include /exercises/proof-generalization.qmd >}}
+
+**Solution:**
+
+{{< include /solutions/proof-generalization.qmd >}}
+
+@exr-proofs-in-S
+
+{{< include /exercises/proofs-in-S.qmd >}}
+
+**Solution:**
+
+{{< include /solutions/proofs-in-S.qmd >}}
+
+@exr-existential-import
+
+{{< include /exercises/existential-import.qmd >}}
+
+**Solution:**
+
+{{< include /solutions/existential-import.qmd >}}
