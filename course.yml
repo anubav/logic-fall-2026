@@ -153,15 +153,12 @@ assignments:
       - polish
       - sheffer
       - expressing-semantic-notions
-  - name: Homework 7
-    assigned: 2026-11-26
-    due: 2026-12-03
-    exercises:
-      - expressions 
   - name: Exam 3
-    assigned: 2026-12-04
+    assigned: 2026-12-02
     due: 2026-12-11
     exercises:
-      - expressions
-       
+      - truth-tables
+      - dual
+      - proofs-in-P
+      - incomplete-fragments-P
             

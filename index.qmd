@@ -50,8 +50,7 @@ This course provides an introduction to logic for students of philosophy. Studen
 | [Homework 5](#){data-hw-stem="hw-06"} | Nov 4 | Nov 10 |
 | [Exam 2](#){data-hw-stem="hw-07"} | Nov 10 | Nov 17 |
 | [Homework 6](#){data-hw-stem="hw-08"} | Nov 17 | Dec 1 |
-| [Homework 7](#){data-hw-stem="hw-09"} | Nov 26 | Dec 3 |
-| [Exam 3](#){data-hw-stem="hw-10"} | Dec 4 | Dec 11 |
+| [Exam 3](#){data-hw-stem="hw-09"} | Dec 2 | Dec 11 |
 :::
 
 ```{=html}

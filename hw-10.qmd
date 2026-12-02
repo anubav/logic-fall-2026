@@ -1,9 +1,0 @@
-# Exam 3 {.unnumbered}
-
-{{< include /assets/macros/macros.qmd >}}
-
-**Due: December 11, 2026**
-
-@exr-expressions
-
-{{< include /exercises/expressions.qmd >}}

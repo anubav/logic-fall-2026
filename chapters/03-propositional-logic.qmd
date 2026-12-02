@@ -39,7 +39,7 @@ We begin by defining a formal language for propositional logic, which we will re
 The alphabet for the language consists, first, of an infinite number of symbols:
 
 $$
-  \p_1,\p_2,\ldots,\p_n,\ldots
+  \p_1,\p_2,\ldots,\p_n,\ldots 
 $$
 
 We refer to these symbols as atoms.
@@ -915,8 +915,8 @@ $\ph\conj\psi\provesp\neg(\neg\ph\disj\neg\psi)$
     13. \neg(\neg\varphi\vee\neg\psi)           [$\neg$+: 11, 12]
 :::
 
-:::{#exr-proofs-in-p .exercise}
-{{< include /exercises/proofs-in-p.qmd >}}
+:::{#exr-proofs-in-P .exercise}
+{{< include /exercises/proofs-in-P.qmd >}}
 :::
 
 ### The Negation-Conditional Fragment of $\p$

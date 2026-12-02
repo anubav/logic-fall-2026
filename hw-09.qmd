@@ -1,9 +1,21 @@
-# Homework 7 {.unnumbered}
+# Exam 3 {.unnumbered}
 
 {{< include /assets/macros/macros.qmd >}}
 
-**Due: December 3, 2026**
+**Due: December 11, 2026**
 
-@exr-expressions
+@exr-truth-tables
 
-{{< include /exercises/expressions.qmd >}}
+{{< include /exercises/truth-tables.qmd >}}
+
+@exr-dual
+
+{{< include /exercises/dual.qmd >}}
+
+@exr-proofs-in-P
+
+{{< include /exercises/proofs-in-P.qmd >}}
+
+@exr-incomplete-fragments-P
+
+{{< include /exercises/incomplete-fragments-P.qmd >}}
