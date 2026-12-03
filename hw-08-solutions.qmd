@@ -1,0 +1,36 @@
+# Homework 6 (with solutions) {.unnumbered}
+
+{{< include /assets/macros/macros.qmd >}}
+
+
+@exr-Lp-syntax
+
+{{< include /exercises/Lp-syntax.qmd >}}
+
+**Solution:**
+
+{{< include /solutions/Lp-syntax.qmd >}}
+
+@exr-polish
+
+{{< include /exercises/polish.qmd >}}
+
+**Solution:**
+
+{{< include /solutions/polish.qmd >}}
+
+@exr-sheffer
+
+{{< include /exercises/sheffer.qmd >}}
+
+**Solution:**
+
+{{< include /solutions/sheffer.qmd >}}
+
+@exr-expressing-semantic-notions
+
+{{< include /exercises/expressing-semantic-notions.qmd >}}
+
+**Solution:**
+
+{{< include /solutions/expressing-semantic-notions.qmd >}}

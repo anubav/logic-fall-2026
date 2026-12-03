@@ -148,6 +148,7 @@ assignments:
   - name: Homework 6
     assigned: 2026-11-17
     due: 2026-12-01
+    show_solutions: true
     exercises:
       - Lp-syntax
       - polish
